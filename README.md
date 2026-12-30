@@ -2,7 +2,7 @@
 
 An end-to-end automated workflow built in **Make.com** (as part of Place-IL's AI First Talent program) that scrapes real tech job postings, compares them against a candidate's CV using **Google Gemini AI**, updates a structured learning tracker, and sends a weekly HTML focus digest.
 
-![Workflow Architecture](flow-diagram.png)
+![Workflow Architecture](Screenshot%202026-12-30%20205926.png)
 
 ## Architecture & Flow
 1. **Automated Job Ingestion & Filtering:** Iterates over 12 tech companies via the **Greenhouse Public REST API**, filters for relevant Junior / Student / Intern engineering roles, fetches full job descriptions, and aggregates them into a single payload.
@@ -15,5 +15,5 @@ An end-to-end automated workflow built in **Make.com** (as part of Place-IL's AI
 * **Data & Alerts:** Greenhouse Public API, Google Sheets, Gmail (Raw HTML)
 
 ## Files
-* `blueprint.json` — Exported Make.com scenario blueprint (credentials stripped; ready to import).
-* `flow-diagram.png` — Visual overview of the end-to-end scenario.
+* `Skill Analyzer - Quest 1.blueprint.json` — Exported Make.com scenario blueprint (credentials stripped; ready to import).
+* `Screenshot 2026-12-30 205926.png` — Visual overview of the end-to-end scenario.
